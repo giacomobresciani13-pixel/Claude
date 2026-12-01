@@ -3,7 +3,7 @@
 // Strategy: answer from the cache straight away (fast, works offline), then update the
 // cache in the background. New content appears the next time the app is opened.
 // Bump CACHE when you change app files, so old caches get cleaned up.
-const CACHE = "china-ready-v2";
+const CACHE = "china-ready-v3";
 const SHELL = [
   "./", "./index.html", "./css/style.css", "./js/app.js", "./js/geo.js", "./js/map.js",
   "./manifest.json", "./icons/icon.svg", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png",

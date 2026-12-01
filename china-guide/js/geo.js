@@ -31,6 +31,7 @@
 
   // Hong Kong does not use GCJ-02: convert only for mainland China.
   window.Geo = {
+    wgsToGcj,
     toAmap(place, city) { return city.mainland ? wgsToGcj(place.ll) : place.ll; },
     amapUrl(place, city) {
       const [lng, lat] = this.toAmap(place, city);

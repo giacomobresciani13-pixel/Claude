@@ -202,7 +202,7 @@
         <div id="map"></div>
         <div class="map-fallback" id="mapFallback" hidden>The map didn't load (slow or blocked network). The list works without it.</div>
       </div>
-      <p class="muted small">Map data © OpenStreetMap contributors. The map needs internet; everything else works offline.</p>
+      <p class="muted small">The map needs internet; everything else works offline. Map labels in English are automatic translations: always use the Chinese name to show drivers.</p>
     </div>`;
     $("#catChips").addEventListener("click", (e) => {
       const b = e.target.closest(".chip"); if (!b) return;

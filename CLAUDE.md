@@ -13,7 +13,8 @@ The app lives in `china-guide/`. It is published to GitHub Pages by `.github/wor
 ## Decisions taken (keep updated)
 - Plain HTML/CSS/JS, no build step. Content in `china-guide/data/` (JSON). `data/manifest.json` lists every content file: the app and the service worker both read it, so a new file must be added there.
 - City files have `status`: `coming-soon`, `draft` (old content, not yet checked) or `complete`. Practical facts carry `lastChecked` ("Month YYYY") or `null` → the app shows "Not yet checked — check before you go". Empty template fields show "Check before you go".
-- The map is an optional extra: MapLibre is self-hosted in `vendor/`, loaded only when the user opens the map. Tiles (OpenFreeMap) need internet; the place list never depends on the map.
+- The map is an optional extra: MapLibre is self-hosted in `vendor/`, loaded only when the user opens the map. The place list never depends on the map.
+- Base map (decided by Giacomo, Dec 2026): mainland China uses Amap (Gaode) raster tiles with English labels (`webrd0X.is.autonavi.com`, `lang=en`), used without an official API key. Amap tiles are GCJ-02, so places and the GPS dot are converted with `Geo.wgsToGcj`. If no tile loads in 10 s, the map falls back to OpenFreeMap (WGS-84). Hong Kong always uses OpenFreeMap. The "where am I" button is custom (not MapLibre's GeolocateControl) because of the conversion.
 - Coordinates are WGS-84; converted to GCJ-02 for Amap links (`js/geo.js`).
 - Service worker: cache-first with background update. Bump `CACHE` in `sw.js` when app files change.
 - Combined destinations (Shenzhen & Guangzhou, Guilin & Yangshuo) are one city file; each place has an `area` field.

@@ -26,6 +26,6 @@ cd china-guide && python3 -m http.server 8000
 Poi apri http://localhost:8000
 
 ## Note tecniche
-- La libreria della mappa (MapLibre) è salvata in `vendor/`, non presa da siti esterni. Le immagini della mappa (OpenFreeMap) invece richiedono internet: se non caricano, la lista dei luoghi funziona lo stesso.
+- La libreria della mappa (MapLibre) è salvata in `vendor/`. In Cina continentale la mappa usa Amap (Gaode) con i nomi in inglese; a Hong Kong, o se Amap non carica, usa OpenFreeMap. La mappa richiede internet: se non carica, la lista dei luoghi funziona lo stesso.
 - Le coordinate sono WGS-84; per Amap vengono convertite in GCJ-02 (`js/geo.js`).
 - Dopo una modifica ai file dell'app, aumenta il numero di versione `CACHE` in `sw.js`.
