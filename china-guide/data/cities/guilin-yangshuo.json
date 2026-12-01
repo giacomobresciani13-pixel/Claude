@@ -1,0 +1,25 @@
+{
+  "id": "guilin-yangshuo",
+  "name": "Guilin & Yangshuo",
+  "zh": "桂林 · 阳朔",
+  "py": "Guìlín · Yángshuò",
+  "status": "coming-soon",
+  "mainland": true,
+  "center": [
+    110.49,
+    24.95
+  ],
+  "zoom": 9.5,
+  "intro": "Karst mountains, the Li River and countryside cycling.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": []
+}

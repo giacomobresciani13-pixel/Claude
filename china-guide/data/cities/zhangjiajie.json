@@ -1,0 +1,25 @@
+{
+  "id": "zhangjiajie",
+  "name": "Zhangjiajie",
+  "zh": "张家界",
+  "py": "Zhāngjiājiè",
+  "status": "coming-soon",
+  "mainland": true,
+  "center": [
+    110.479,
+    29.117
+  ],
+  "zoom": 10,
+  "intro": "Tall sandstone pillars, glass bridges and mountain trails.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": []
+}

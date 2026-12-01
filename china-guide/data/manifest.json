@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "_help": "List of all content files. To add a city: create data/cities/<id>.json and add the id here. The app and the offline cache both read this list.",
+  "meta": "data/meta.json",
+  "phrases": "data/phrases.json",
+  "emergency": "data/emergency.json",
+  "setup": [
+    "data/setup/entry-visa.json",
+    "data/setup/payments.json",
+    "data/setup/internet.json",
+    "data/setup/apps.json",
+    "data/setup/transport.json",
+    "data/setup/accommodation.json",
+    "data/setup/money.json",
+    "data/setup/safety.json",
+    "data/setup/phrases.json"
+  ],
+  "cities": [
+    "data/cities/beijing.json",
+    "data/cities/shanghai.json",
+    "data/cities/xian.json",
+    "data/cities/chengdu.json",
+    "data/cities/guilin-yangshuo.json",
+    "data/cities/hangzhou.json",
+    "data/cities/shenzhen-guangzhou.json",
+    "data/cities/zhangjiajie.json",
+    "data/cities/chongqing.json",
+    "data/cities/hongkong.json"
+  ]
+}

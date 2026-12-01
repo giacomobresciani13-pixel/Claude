@@ -1,0 +1,41 @@
+{
+  "id": "internet",
+  "icon": "📶",
+  "title": "Internet",
+  "why": "On Chinese networks many Western apps don't work: Google, WhatsApp, Instagram, Gmail and others.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w4",
+      "text": "Check that your phone supports eSIM"
+    },
+    {
+      "when": "w2",
+      "text": "Buy a China eSIM or turn on roaming with your home provider. Roaming and most travel eSIMs send your data through another country, so your usual apps keep working"
+    },
+    {
+      "when": "w1",
+      "text": "Install the eSIM at home on Wi-Fi, but switch it on only when you land"
+    },
+    {
+      "when": "w1",
+      "text": "Download the offline Chinese pack in your translator app"
+    }
+  ],
+  "tips": [
+    {
+      "q": "WhatsApp doesn't work on the hotel Wi-Fi",
+      "a": "Normal: hotel Wi-Fi is a Chinese network. Turn Wi-Fi off and use your eSIM or roaming data."
+    },
+    {
+      "q": "Do I need a Chinese phone number?",
+      "a": "Usually not. Alipay, WeChat, Didi and Trip.com work with a foreign number. For a local SIM you need your passport in a China Mobile, China Unicom or China Telecom shop."
+    },
+    {
+      "q": "What about VPNs?",
+      "a": "Their legal status in China is unclear, and many stop working. Roaming or a travel eSIM is the simple option most travellers use."
+    }
+  ],
+  "note": "Check how many GB you get: maps and video use a lot of data.",
+  "order": 3
+}

@@ -1,0 +1,57 @@
+{
+  "id": "payments",
+  "icon": "💳",
+  "title": "Payments",
+  "why": "In China almost everyone pays with a phone. Many small places don't take foreign cards.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w4",
+      "text": "Install Alipay (支付宝) and sign up with your home phone number"
+    },
+    {
+      "when": "w4",
+      "text": "Verify your identity in Alipay with your passport"
+    },
+    {
+      "when": "w4",
+      "text": "Link a Visa or Mastercard to Alipay (two different cards is safer)"
+    },
+    {
+      "when": "w4",
+      "text": "Install WeChat (微信), then add a card in Me → Services → Wallet"
+    },
+    {
+      "when": "w2",
+      "text": "Tell your bank you are travelling to China and turn on overseas and online payments"
+    },
+    {
+      "when": "arrival",
+      "text": "Make your first small payment with Alipay (a bottle of water is enough)"
+    },
+    {
+      "when": "arrival",
+      "text": "Get a little cash (CNY) from a bank ATM as a backup"
+    }
+  ],
+  "tips": [
+    {
+      "q": "My payment was declined",
+      "a": "Often your own bank blocks the foreign payment. Call or message your bank, then try your second card."
+    },
+    {
+      "q": "Are there fees?",
+      "a": "Alipay and WeChat may charge a fee on larger payments. The limits and fees change: check them in the app before you go."
+    },
+    {
+      "q": "The shop wants to scan MY code",
+      "a": "Open Alipay → Pay/Receive and show the barcode. If there is a QR code on the counter, you scan it with 'Scan'."
+    },
+    {
+      "q": "The restaurant has a QR code on the table",
+      "a": "Scan it with Alipay or WeChat. A menu opens inside the app; you order and pay there."
+    }
+  ],
+  "note": "Alipay is the most important app of the trip. Set it up at home, with Wi-Fi and time to fix problems.",
+  "order": 2
+}

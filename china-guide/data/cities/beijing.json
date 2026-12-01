@@ -1,0 +1,25 @@
+{
+  "id": "beijing",
+  "name": "Beijing",
+  "zh": "北京",
+  "py": "Běijīng",
+  "status": "coming-soon",
+  "mainland": true,
+  "center": [
+    116.3975,
+    39.9087
+  ],
+  "zoom": 11.5,
+  "intro": "The capital: the Forbidden City, the Great Wall and old hutong lanes.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": []
+}

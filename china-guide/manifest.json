@@ -1,10 +1,16 @@
 {
-  "name": "China Ready — guida per il primo viaggio in Cina",
+  "name": "China Ready — your first trip to China",
   "short_name": "China Ready",
+  "description": "Trip setup checklist, places to visit and useful phrases for your first trip to China. Works offline.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f6f4f1",
   "theme_color": "#c8102e",
-  "lang": "it",
-  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
 }

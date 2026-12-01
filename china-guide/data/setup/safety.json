@@ -1,0 +1,33 @@
+{
+  "id": "safety",
+  "icon": "🩺",
+  "title": "Safety, health & etiquette",
+  "why": "China is generally safe for travellers. A few habits make the trip smoother.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w2",
+      "text": "Save your country's embassy and consulate numbers in your phone"
+    },
+    {
+      "when": "trip",
+      "text": "Carry your passport every day: you need it for trains, museums and hotels"
+    },
+    {
+      "when": "trip",
+      "text": "Don't drink tap water: buy bottled water or ask for hot water (热水)"
+    },
+    {
+      "when": "trip",
+      "text": "Emergency numbers on the mainland: police 110, ambulance 120, fire 119 (see the SOS tab)"
+    }
+  ],
+  "tips": [
+    {
+      "q": "Spicy food",
+      "a": "In Sichuan and Chongqing even 'a little spicy' (微辣 wēi là) is strong. Say 不要辣 (bú yào là) for no chilli."
+    }
+  ],
+  "note": "Scams near tourist sites and etiquette basics are coming in the next update.",
+  "order": 8
+}

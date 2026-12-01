@@ -1,0 +1,33 @@
+{
+  "id": "money",
+  "icon": "💴",
+  "title": "Money & budget",
+  "why": "Know what things cost and how to pay, so you are never stuck.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w2",
+      "text": "Check your cards work for overseas ATM withdrawals"
+    },
+    {
+      "when": "arrival",
+      "text": "Withdraw a small amount of cash at a big bank ATM (for example Bank of China) as a backup"
+    },
+    {
+      "when": "trip",
+      "text": "No tipping in mainland China"
+    },
+    {
+      "when": "trip",
+      "text": "Bargain only at markets, never in shops with fixed prices"
+    }
+  ],
+  "tips": [
+    {
+      "q": "The ATM refuses my card",
+      "a": "Try another bank, and check that overseas withdrawals are turned on with your bank."
+    }
+  ],
+  "note": "Daily budgets by travel style are coming in the next update.",
+  "order": 7
+}

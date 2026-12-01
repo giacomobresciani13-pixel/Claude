@@ -1,0 +1,221 @@
+{
+  "id": "xian",
+  "name": "Xi'an",
+  "zh": "西安",
+  "py": "Xī'ān",
+  "status": "draft",
+  "mainland": true,
+  "center": [
+    108.948,
+    34.259
+  ],
+  "zoom": 12.5,
+  "intro": "Ancient capital: the Terracotta Warriors, the city wall and the Muslim Quarter.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": [
+    {
+      "id": "xa-terracotta",
+      "cat": "see",
+      "name": "Terracotta Warriors",
+      "zh": "秦始皇兵马俑博物馆",
+      "py": "Qín Shǐhuáng Bīngmǎyǒng Bówùguǎn",
+      "area": null,
+      "ll": [
+        109.2785,
+        34.3848
+      ],
+      "why": "Thousands of life-size clay soldiers, 2,200 years old.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "About 1 hour from the city centre. Book online with your passport: places are limited."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-bell",
+      "cat": "see",
+      "name": "Bell Tower",
+      "zh": "钟楼",
+      "py": "Zhōnglóu",
+      "area": null,
+      "ll": [
+        108.9425,
+        34.261
+      ],
+      "why": "The exact centre of the walled city, beautiful when lit up at night.",
+      "getThere": {
+        "metro": "Line 2/6 · Zhonglou",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-muslim",
+      "cat": "eat",
+      "name": "Muslim Quarter",
+      "zh": "回民街",
+      "py": "Huímín Jiē",
+      "area": null,
+      "ll": [
+        108.9395,
+        34.2635
+      ],
+      "why": "Xi'an's famous street-food area.",
+      "getThere": {
+        "metro": "Line 2 · Zhonglou",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Try roujiamo (肉夹馍), yangrou paomo (羊肉泡馍) and lamb skewers.",
+        "The side streets feel more local than the main street."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-wall",
+      "cat": "see",
+      "name": "City Wall · South Gate",
+      "zh": "永宁门",
+      "py": "Yǒngníng Mén",
+      "area": null,
+      "ll": [
+        108.943,
+        34.251
+      ],
+      "why": "Ride a bike on top of the old city wall.",
+      "getThere": {
+        "metro": "Line 2 · Yongningmen",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "A full loop on the wall is about 14 km."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-goose",
+      "cat": "see",
+      "name": "Big Wild Goose Pagoda",
+      "zh": "大雁塔",
+      "py": "Dàyàn Tǎ",
+      "area": null,
+      "ll": [
+        108.9592,
+        34.2192
+      ],
+      "why": "A Tang-dynasty pagoda with a fountain show in the north square.",
+      "getThere": {
+        "metro": "Line 3/4 · Dayanta",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Fountain show times change: check before you go."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-datang",
+      "cat": "see",
+      "name": "Datang Everbright City",
+      "zh": "大唐不夜城",
+      "py": "Dà Táng Bú Yè Chéng",
+      "area": null,
+      "ll": [
+        108.96,
+        34.214
+      ],
+      "why": "A lit-up Tang-style boulevard with street shows.",
+      "getThere": {
+        "metro": "Line 4 · Datang Furong Yuan",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Go after sunset."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "xa-north",
+      "cat": "move",
+      "name": "Xi'an North Railway Station",
+      "zh": "西安北站",
+      "py": "Xī'ān Běi Zhàn",
+      "area": null,
+      "ll": [
+        108.939,
+        34.377
+      ],
+      "why": "Main high-speed train station: trains to Beijing, Chengdu, Chongqing and more.",
+      "getThere": {
+        "metro": "Line 2/4/14 · Beikezhan",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Arrive early: there are security checks."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    }
+  ]
+}

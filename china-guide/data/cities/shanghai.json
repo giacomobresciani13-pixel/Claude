@@ -1,0 +1,25 @@
+{
+  "id": "shanghai",
+  "name": "Shanghai",
+  "zh": "上海",
+  "py": "Shànghǎi",
+  "status": "coming-soon",
+  "mainland": true,
+  "center": [
+    121.4737,
+    31.2304
+  ],
+  "zoom": 11.5,
+  "intro": "China's biggest city: the Bund, the skyline of Pudong and old lane houses.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": []
+}

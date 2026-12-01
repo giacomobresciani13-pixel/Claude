@@ -1,0 +1,25 @@
+{
+  "id": "hangzhou",
+  "name": "Hangzhou",
+  "zh": "杭州",
+  "py": "Hángzhōu",
+  "status": "coming-soon",
+  "mainland": true,
+  "center": [
+    120.1551,
+    30.2741
+  ],
+  "zoom": 12,
+  "intro": "West Lake, tea villages and an easy trip from Shanghai.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": []
+}

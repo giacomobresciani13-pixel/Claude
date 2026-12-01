@@ -1,0 +1,404 @@
+{
+  "id": "shenzhen-guangzhou",
+  "name": "Shenzhen & Guangzhou",
+  "zh": "深圳 · 广州",
+  "py": "Shēnzhèn · Guǎngzhōu",
+  "status": "draft",
+  "mainland": true,
+  "center": [
+    113.7,
+    22.85
+  ],
+  "zoom": 9,
+  "intro": "Shenzhen: high-tech city next to Hong Kong. Guangzhou: the home of Cantonese food and dim sum.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": [
+    {
+      "id": "sz-pingan",
+      "cat": "see",
+      "name": "Ping An Finance Centre",
+      "zh": "平安金融中心",
+      "py": "Píng'ān Jīnróng Zhōngxīn",
+      "area": "Shenzhen",
+      "ll": [
+        114.05,
+        22.5367
+      ],
+      "why": "City views from one of China's tallest buildings.",
+      "getThere": {
+        "metro": "Line 1/3 · Shopping Park",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-huaqiang",
+      "cat": "shop",
+      "name": "Huaqiangbei electronics market",
+      "zh": "华强北",
+      "py": "Huáqiáng Běi",
+      "area": "Shenzhen",
+      "ll": [
+        114.0858,
+        22.5449
+      ],
+      "why": "A huge electronics market district.",
+      "getThere": {
+        "metro": "Line 1 · Huaqiang Lu",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Bargain, and always test the product before you pay."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-oct",
+      "cat": "see",
+      "name": "OCT Loft",
+      "zh": "华侨城创意文化园",
+      "py": "Huáqiáochéng Chuàngyì Wénhuà Yuán",
+      "area": "Shenzhen",
+      "ll": [
+        113.9868,
+        22.5402
+      ],
+      "why": "Old factories turned into galleries, cafés and design shops.",
+      "getThere": {
+        "metro": "Line 1 · Qiaocheng Dong",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-bay",
+      "cat": "see",
+      "name": "Shenzhen Bay Park",
+      "zh": "深圳湾公园",
+      "py": "Shēnzhèn Wān Gōngyuán",
+      "area": "Shenzhen",
+      "ll": [
+        113.955,
+        22.516
+      ],
+      "why": "A long seafront park with views of Hong Kong.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Great at sunset."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-dafen",
+      "cat": "shop",
+      "name": "Dafen Oil Painting Village",
+      "zh": "大芬油画村",
+      "py": "Dàfēn Yóuhuà Cūn",
+      "area": "Shenzhen",
+      "ll": [
+        114.1355,
+        22.6133
+      ],
+      "why": "A village of painters selling copies and original paintings.",
+      "getThere": {
+        "metro": "Line 3 · Dafen",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-coconut",
+      "cat": "eat",
+      "name": "Coconut chicken hot pot",
+      "zh": "椰子鸡",
+      "py": "Yēzi Jī",
+      "area": "Shenzhen",
+      "ll": [
+        114.056,
+        22.541
+      ],
+      "why": "Shenzhen's signature dish: chicken in fresh coconut broth, not spicy.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Search '椰子鸡' on Dianping to find a restaurant near you."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-luohu",
+      "cat": "move",
+      "name": "Luohu border crossing (to Hong Kong)",
+      "zh": "罗湖口岸",
+      "py": "Luóhú Kǒu'àn",
+      "area": "Shenzhen",
+      "ll": [
+        114.113,
+        22.532
+      ],
+      "why": "Walk across the border to Hong Kong's East Rail Line.",
+      "getThere": {
+        "metro": "Line 1 · Luohu",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Bring your passport."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "sz-futian-cp",
+      "cat": "move",
+      "name": "Futian border crossing (to Hong Kong)",
+      "zh": "福田口岸",
+      "py": "Fútián Kǒu'àn",
+      "area": "Shenzhen",
+      "ll": [
+        114.068,
+        22.517
+      ],
+      "why": "Border crossing to Lok Ma Chau station in Hong Kong.",
+      "getThere": {
+        "metro": "Line 4/10 · Futian Checkpoint",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-tower",
+      "cat": "see",
+      "name": "Canton Tower",
+      "zh": "广州塔",
+      "py": "Guǎngzhōu Tǎ",
+      "area": "Guangzhou",
+      "ll": [
+        113.3245,
+        23.1066
+      ],
+      "why": "Guangzhou's landmark tower, lit up at night.",
+      "getThere": {
+        "metro": "Line 3/APM · Canton Tower",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Combine it with an evening Pearl River cruise."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-shamian",
+      "cat": "see",
+      "name": "Shamian Island",
+      "zh": "沙面岛",
+      "py": "Shāmiàn Dǎo",
+      "area": "Guangzhou",
+      "ll": [
+        113.241,
+        23.108
+      ],
+      "why": "Quiet island of colonial-era buildings and old trees.",
+      "getThere": {
+        "metro": "Line 1/6 · Huangsha",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-chen",
+      "cat": "see",
+      "name": "Chen Clan Ancestral Hall",
+      "zh": "陈家祠",
+      "py": "Chén Jiā Cí",
+      "area": "Guangzhou",
+      "ll": [
+        113.245,
+        23.126
+      ],
+      "why": "Masterpiece of wood, stone and ceramic carving.",
+      "getThere": {
+        "metro": "Line 1 · Chen Clan Academy",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Check the closing days before you go."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-beijinglu",
+      "cat": "shop",
+      "name": "Beijing Road pedestrian street",
+      "zh": "北京路步行街",
+      "py": "Běijīng Lù Bùxíng Jiē",
+      "area": "Guangzhou",
+      "ll": [
+        113.269,
+        23.125
+      ],
+      "why": "Busy shopping street with old road surfaces visible under glass.",
+      "getThere": {
+        "metro": "Line 6 · Beijing Lu",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-taotaoju",
+      "cat": "eat",
+      "name": "Tao Tao Ju (dim sum)",
+      "zh": "陶陶居",
+      "py": "Táotáo Jū",
+      "area": "Guangzhou",
+      "ll": [
+        113.2475,
+        23.1205
+      ],
+      "why": "Historic dim sum restaurant.",
+      "getThere": {
+        "metro": "Line 1 · Changshou Lu",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Try har gow (shrimp dumplings) and char siu bao (pork buns)."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "gz-huacheng",
+      "cat": "see",
+      "name": "Huacheng Square",
+      "zh": "花城广场",
+      "py": "Huāchéng Guǎngchǎng",
+      "area": "Guangzhou",
+      "ll": [
+        113.324,
+        23.12
+      ],
+      "why": "Modern skyline, the Opera House and the Guangdong Museum.",
+      "getThere": {
+        "metro": "APM · Huacheng Dadao",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    }
+  ]
+}

@@ -1,30 +1,31 @@
 # China Ready 中
 
-Guida web (installabile su telefono come PWA) per chi va in Cina per la prima volta.
-Città: Shenzhen, Hong Kong, Guangzhou, Xi'an, Chengdu, Chongqing.
+Guida web in inglese (installabile sul telefono come app) per chi va in Cina per la prima volta.
+Funziona offline dopo la prima apertura.
 
-## Funzioni
-- **Mappa 3D** (MapLibre + OpenFreeMap): edifici 3D, rilievo del terreno, rotazione, geolocalizzazione.
-- **Luoghi e ristoranti** per città con nome cinese, pinyin, metro e consiglio pratico.
-- **"Mostra al tassista"**: nome in cinese a schermo intero.
-- **Apri/Naviga in Amap** con coordinate convertite WGS-84 → GCJ-02 (`js/geo.js`), così il pin è nel punto giusto.
-- **Setup interattivo**: visto, eSIM, Alipay, WeChat, Amap, Didi, treni, cibo, arrivo, Hong Kong — con checklist salvata sul dispositivo e problemi comuni.
-- **Frasi** con pronuncia (sintesi vocale) e **SOS** con numeri di emergenza e consolati.
-- Guida, frasi e SOS funzionano **offline** (service worker).
+## Le 4 schede
+- **Setup** — checklist "Set up your trip", ordinabile per tempo ("8+ weeks before"…) o per argomento (9 sezioni). Le spunte restano salvate sul telefono.
+- **Places** — le 10 città nell'ordine scelto. Ogni città ha una panoramica e una lista di luoghi con la scheda fissa (come arrivare, biglietti, orari, tempo necessario, momento migliore, consigli, nei dintorni). Mappa opzionale.
+- **Phrases** — frasi con caratteri, pinyin, audio e modalità "mostra a schermo intero".
+- **SOS** — numeri di emergenza e frasi rapide.
 
-## Avvio locale
+## Dove sono i contenuti
+Tutti i testi sono in `data/` (file JSON):
+- `data/manifest.json` — l'elenco di tutti i file. **Se aggiungi un file, aggiungilo qui** (lo usano sia l'app sia la cache offline).
+- `data/setup/*.json` — le 9 sezioni del setup.
+- `data/cities/*.json` — una città per file. `status`: `coming-soon`, `draft` (bozza) o `complete`.
+- `data/phrases.json`, `data/emergency.json`, `data/meta.json` (fasi temporali, categorie, festività).
+
+Ogni dato pratico ha `lastChecked` (es. `"December 2026"`). Se è `null`, l'app mostra "Not yet checked — check before you go".
+I campi vuoti dei luoghi mostrano "Check before you go".
+
+## Provarla sul computer
 ```bash
 cd china-guide && python3 -m http.server 8000
-# apri http://localhost:8000
 ```
+Poi apri http://localhost:8000
 
-## Aggiungere un luogo
-In `js/data/places.js`, coordinate **WGS-84** (quelle di Google Maps fuori dalla Cina / OpenStreetMap):
-```js
-{ id: "cd-xxx", city: "chengdu", cat: "eat", name: "…", zh: "…", py: "…", ll: [lng, lat], tip: "…", metro: "…" }
-```
-
-## Limiti noti / prossimi passi
-- Le tile di OpenFreeMap dalla Cina possono essere lente: per un'app in produzione usare l'SDK Amap (3D nativo, dati locali).
-- Alcuni luoghi "cibo" indicano una zona o un piatto tipico, non un locale preciso: da completare con i tuoi ristoranti preferiti.
-- Regole su visti e commissioni cambiano spesso: verificarle prima di ogni pubblicazione.
+## Note tecniche
+- La libreria della mappa (MapLibre) è salvata in `vendor/`, non presa da siti esterni. Le immagini della mappa (OpenFreeMap) invece richiedono internet: se non caricano, la lista dei luoghi funziona lo stesso.
+- Le coordinate sono WGS-84; per Amap vengono convertite in GCJ-02 (`js/geo.js`).
+- Dopo una modifica ai file dell'app, aumenta il numero di versione `CACHE` in `sw.js`.

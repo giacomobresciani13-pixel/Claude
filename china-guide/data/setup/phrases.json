@@ -1,0 +1,20 @@
+{
+  "id": "phrases",
+  "icon": "💬",
+  "title": "Useful phrases",
+  "why": "A few words, and the Chinese characters on your screen, solve most problems.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w1",
+      "text": "Open the Phrases tab and read through it once"
+    },
+    {
+      "when": "w1",
+      "text": "Try the full-screen mode: tap a phrase to show it to a driver or waiter"
+    }
+  ],
+  "tips": [],
+  "note": "Phrases work offline.",
+  "order": 9
+}

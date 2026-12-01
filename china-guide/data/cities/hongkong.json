@@ -1,0 +1,284 @@
+{
+  "id": "hongkong",
+  "name": "Hong Kong",
+  "zh": "香港",
+  "py": "Xiānggǎng",
+  "status": "draft",
+  "mainland": false,
+  "center": [
+    114.1694,
+    22.3
+  ],
+  "zoom": 12.8,
+  "intro": "A separate system: its own entry rules, Hong Kong dollars and open internet.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [
+    "Currency: Hong Kong dollar (HKD), not Chinese yuan.",
+    "Octopus card for transport and shops: buy it at the airport or MTR stations, or add it to Apple Wallet.",
+    "Internet is open: Google, WhatsApp and Instagram work, also on Wi-Fi.",
+    "Plugs are type G (British style): bring an adapter.",
+    "Traffic drives on the left: look right before you cross.",
+    "Emergency number: 999.",
+    "Crossing to Shenzhen counts as a new entry into mainland China: bring your passport."
+  ],
+  "places": [
+    {
+      "id": "hk-peak",
+      "cat": "see",
+      "name": "Victoria Peak",
+      "zh": "太平山頂",
+      "py": "Tàipíng Shāndǐng",
+      "area": null,
+      "ll": [
+        114.15,
+        22.271
+      ],
+      "why": "The classic view over Hong Kong's skyline.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Take the Peak Tram or a bus. Go before sunset and stay for the lights."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-ferry",
+      "cat": "move",
+      "name": "Star Ferry · Tsim Sha Tsui",
+      "zh": "天星小輪 尖沙咀",
+      "py": "Tiānxīng Xiǎolún",
+      "area": null,
+      "ll": [
+        114.1688,
+        22.2937
+      ],
+      "why": "A short, cheap and beautiful harbour crossing.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Pay with an Octopus card or contactless card."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-temple",
+      "cat": "shop",
+      "name": "Temple Street Night Market",
+      "zh": "廟街夜市",
+      "py": "Miàojiē Yèshì",
+      "area": null,
+      "ll": [
+        114.17,
+        22.306
+      ],
+      "why": "Evening market with street food and stalls.",
+      "getThere": {
+        "metro": "MTR · Jordan",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Bargain."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-buddha",
+      "cat": "see",
+      "name": "Tian Tan Buddha (Lantau Island)",
+      "zh": "天壇大佛",
+      "py": "Tiāntán Dàfó",
+      "area": null,
+      "ll": [
+        113.905,
+        22.254
+      ],
+      "why": "A giant bronze Buddha on a mountain top.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "The Ngong Ping 360 cable car leaves from Tung Chung. It can close in strong wind."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-ladies",
+      "cat": "shop",
+      "name": "Ladies' Market · Mong Kok",
+      "zh": "女人街",
+      "py": "Nǚrén Jiē",
+      "area": null,
+      "ll": [
+        114.171,
+        22.319
+      ],
+      "why": "Street market in one of the densest areas on Earth.",
+      "getThere": {
+        "metro": "MTR · Mong Kok",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-maks",
+      "cat": "eat",
+      "name": "Mak's Noodle (wonton noodles)",
+      "zh": "麥奀雲吞麵世家",
+      "py": "Mài Ēn Yúntūn Miàn Shìjiā",
+      "area": null,
+      "ll": [
+        114.1545,
+        22.283
+      ],
+      "why": "Historic wonton noodle shop in Central.",
+      "getThere": {
+        "metro": "MTR · Central",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Small bowls: you may want two."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-kams",
+      "cat": "eat",
+      "name": "Kam's Roast Goose",
+      "zh": "甘牌燒鵝",
+      "py": "Gān Pái Shāo'é",
+      "area": null,
+      "ll": [
+        114.1755,
+        22.2775
+      ],
+      "why": "Famous roast goose in Wan Chai.",
+      "getThere": {
+        "metro": "MTR · Wan Chai",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Arrive before lunch to avoid the queue."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-adc",
+      "cat": "eat",
+      "name": "Australia Dairy Company",
+      "zh": "澳洲牛奶公司",
+      "py": "Àozhōu Niúnǎi Gōngsī",
+      "area": null,
+      "ll": [
+        114.1707,
+        22.3047
+      ],
+      "why": "Legendary local café: scrambled eggs and milk pudding.",
+      "getThere": {
+        "metro": "MTR · Jordan",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Service is very fast and brusque. That's normal."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "hk-wk",
+      "cat": "move",
+      "name": "West Kowloon Station (high-speed rail)",
+      "zh": "香港西九龍站",
+      "py": "Xiānggǎng Xījiǔlóng Zhàn",
+      "area": null,
+      "ll": [
+        114.165,
+        22.304
+      ],
+      "why": "High-speed trains to Shenzhen, Guangzhou and the rest of China.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Border controls for mainland China are inside the station."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    }
+  ]
+}

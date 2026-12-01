@@ -10,6 +10,14 @@ Target user: an English-speaking traveller (Australia, Europe, US) with no knowl
 
 The app lives in `china-guide/`. It is published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
 
+## Decisions taken (keep updated)
+- Plain HTML/CSS/JS, no build step. Content in `china-guide/data/` (JSON). `data/manifest.json` lists every content file: the app and the service worker both read it, so a new file must be added there.
+- City files have `status`: `coming-soon`, `draft` (old content, not yet checked) or `complete`. Practical facts carry `lastChecked` ("Month YYYY") or `null` → the app shows "Not yet checked — check before you go". Empty template fields show "Check before you go".
+- The map is an optional extra: MapLibre is self-hosted in `vendor/`, loaded only when the user opens the map. Tiles (OpenFreeMap) need internet; the place list never depends on the map.
+- Coordinates are WGS-84; converted to GCJ-02 for Amap links (`js/geo.js`).
+- Service worker: cache-first with background update. Bump `CACHE` in `sw.js` when app files change.
+- Combined destinations (Shenzhen & Guangzhou, Guilin & Yangshuo) are one city file; each place has an `area` field.
+
 ## Language rules
 - All app content is in English. Clear, short sentences. No jargon.
 - Always give place names in three forms: English name, Chinese characters, pinyin. Example: Temple of Heaven — 天坛 — Tiāntán. (Travellers show the characters to taxi drivers and type them into Chinese map apps.)

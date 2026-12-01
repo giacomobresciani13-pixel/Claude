@@ -1,5 +1,6 @@
-// WGS-84 -> GCJ-02 (il sistema "offuscato" obbligatorio per le mappe in Cina continentale).
-// Senza conversione i pin su Amap/Didi risultano spostati di 300–600 m.
+// WGS-84 -> GCJ-02 (the shifted coordinate system required by maps in mainland China).
+// Without this conversion, pins in Amap/Didi end up 300–600 m away from the real place.
+// Coordinates in data/cities/*.json are WGS-84 (the same as GPS and OpenStreetMap).
 (function () {
   const PI = Math.PI, A = 6378245.0, EE = 0.00669342162296594323;
 
@@ -28,7 +29,7 @@
     return [lng + dLng, lat + dLat];
   }
 
-  // Hong Kong non usa GCJ-02: si converte solo per la Cina continentale.
+  // Hong Kong does not use GCJ-02: convert only for mainland China.
   window.Geo = {
     toAmap(place, city) { return city.mainland ? wgsToGcj(place.ll) : place.ll; },
     amapUrl(place, city) {
@@ -39,10 +40,6 @@
     navUrl(place, city) {
       const [lng, lat] = this.toAmap(place, city);
       return `https://uri.amap.com/navigation?to=${lng.toFixed(6)},${lat.toFixed(6)},${encodeURIComponent(place.zh)}&mode=car&coordinate=gaode&callnative=1&src=chinaguide`;
-    },
-    googleUrl(place) {
-      const [lng, lat] = place.ll;
-      return `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
     }
   };
 })();

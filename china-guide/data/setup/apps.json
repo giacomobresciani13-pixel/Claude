@@ -1,0 +1,57 @@
+{
+  "id": "apps",
+  "icon": "📱",
+  "title": "Essential apps",
+  "why": "Some apps are hard to download or verify once you are in China. Install them all at home.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w4",
+      "text": "Alipay — pay for everything, plus metro, taxis and translation inside the app"
+    },
+    {
+      "when": "w4",
+      "text": "WeChat — messages with hotels and guides, WeChat Pay, booking 'mini-programs'"
+    },
+    {
+      "when": "w2",
+      "text": "A map app: Amap / Gaode (高德地图), or Apple Maps on iPhone (in China it uses Amap data)"
+    },
+    {
+      "when": "w2",
+      "text": "Didi — taxis and ride-hailing, in English (also available inside Alipay)"
+    },
+    {
+      "when": "w2",
+      "text": "Trip.com — trains, hotels and flights, in English"
+    },
+    {
+      "when": "w2",
+      "text": "A translator with camera mode and offline Chinese"
+    },
+    {
+      "when": "w2",
+      "text": "Dianping (大众点评) — reviews and photos of restaurants"
+    }
+  ],
+  "tips": [
+    {
+      "q": "WeChat asks another user to verify me",
+      "a": "This can happen with new foreign accounts. Ask a friend who has used WeChat for a while to scan your QR code."
+    },
+    {
+      "q": "The map pin is in the wrong place",
+      "a": "Chinese maps use a shifted coordinate system. Pins from Western maps can be off by a few hundred metres. This app converts coordinates when you open a place in Amap."
+    },
+    {
+      "q": "The Didi driver calls me and I don't speak Chinese",
+      "a": "Use the in-app chat: it translates automatically."
+    },
+    {
+      "q": "Searching in English doesn't find the place",
+      "a": "Copy the Chinese name from this app and paste it into Amap or Didi. Search in Chinese is much more precise."
+    }
+  ],
+  "note": "Set each app to English in its settings before you travel.",
+  "order": 4
+}

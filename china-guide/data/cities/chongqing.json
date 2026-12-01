@@ -1,0 +1,218 @@
+{
+  "id": "chongqing",
+  "name": "Chongqing",
+  "zh": "重庆",
+  "py": "Chóngqìng",
+  "status": "draft",
+  "mainland": true,
+  "center": [
+    106.565,
+    29.562
+  ],
+  "zoom": 13,
+  "intro": "A city built on hills: floors and streets stack on top of each other.",
+  "overview": {
+    "whyGo": null,
+    "days": null,
+    "bestSeason": null,
+    "gettingThere": [],
+    "whereToStay": null,
+    "gettingAround": null,
+    "lastChecked": null
+  },
+  "goodToKnow": [],
+  "places": [
+    {
+      "id": "cq-hongya",
+      "cat": "see",
+      "name": "Hongyadong",
+      "zh": "洪崖洞",
+      "py": "Hóngyá Dòng",
+      "area": null,
+      "ll": [
+        106.5794,
+        29.5631
+      ],
+      "why": "A stilted building on the cliff, spectacular when lit up at night.",
+      "getThere": {
+        "metro": "Line 1/6 · Xiaoshizi",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "You can enter at the bottom and at the top floor, which is at street level."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-jiefangbei",
+      "cat": "shop",
+      "name": "Jiefangbei",
+      "zh": "解放碑",
+      "py": "Jiěfàng Bēi",
+      "area": null,
+      "ll": [
+        106.5772,
+        29.5574
+      ],
+      "why": "The pedestrian heart of the city centre.",
+      "getThere": {
+        "metro": "Line 1/2 · Jiaochangkou",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-liziba",
+      "cat": "move",
+      "name": "Liziba Station",
+      "zh": "李子坝站",
+      "py": "Lǐzǐbà Zhàn",
+      "area": null,
+      "ll": [
+        106.5355,
+        29.553
+      ],
+      "why": "Watch the monorail run straight through an apartment building.",
+      "getThere": {
+        "metro": "Line 2 · Liziba",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-cableway",
+      "cat": "move",
+      "name": "Yangtze River Cableway",
+      "zh": "长江索道",
+      "py": "Chángjiāng Suǒdào",
+      "area": null,
+      "ll": [
+        106.588,
+        29.553
+      ],
+      "why": "A cable car ride across the Yangtze.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Queues can be long in the evening."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-ciqikou",
+      "cat": "see",
+      "name": "Ciqikou Ancient Town",
+      "zh": "磁器口古镇",
+      "py": "Cíqìkǒu Gǔzhèn",
+      "area": null,
+      "ll": [
+        106.448,
+        29.58
+      ],
+      "why": "Old river port with lanes and snacks.",
+      "getThere": {
+        "metro": "Line 1 · Ciqikou",
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Very busy at weekends."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-bayi",
+      "cat": "eat",
+      "name": "Bayi Road food street",
+      "zh": "八一好吃街",
+      "py": "Bāyī Hǎochī Jiē",
+      "area": null,
+      "ll": [
+        106.576,
+        29.559
+      ],
+      "why": "Chongqing street food: xiaomian (小面) and suanlafen (酸辣粉).",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "Very spicy by default."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    },
+    {
+      "id": "cq-hotpot",
+      "cat": "eat",
+      "name": "Chongqing hot pot",
+      "zh": "重庆火锅",
+      "py": "Chóngqìng Huǒguō",
+      "area": null,
+      "ll": [
+        106.574,
+        29.56
+      ],
+      "why": "Beef-fat broth, stronger than Chengdu hot pot.",
+      "getThere": {
+        "metro": null,
+        "exit": null,
+        "taxi": null,
+        "addressZh": null
+      },
+      "tickets": null,
+      "hours": null,
+      "timeNeeded": null,
+      "bestTime": null,
+      "tips": [
+        "微辣 (wēi là) = a little spicy, 清汤 (qīngtāng) = clear broth."
+      ],
+      "nearby": [],
+      "lastChecked": null
+    }
+  ]
+}

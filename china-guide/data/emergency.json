@@ -1,0 +1,54 @@
+{
+  "lastChecked": null,
+  "mainland": [
+    {
+      "n": "110",
+      "label": "Police"
+    },
+    {
+      "n": "120",
+      "label": "Ambulance"
+    },
+    {
+      "n": "119",
+      "label": "Fire"
+    },
+    {
+      "n": "122",
+      "label": "Traffic accidents"
+    }
+  ],
+  "hk": [
+    {
+      "n": "999",
+      "label": "All emergencies in Hong Kong"
+    }
+  ],
+  "quick": [
+    {
+      "icon": "🆘",
+      "en": "Help!",
+      "zh": "救命！",
+      "py": "jiùmìng!"
+    },
+    {
+      "icon": "🚑",
+      "en": "Please call an ambulance",
+      "zh": "请叫救护车",
+      "py": "qǐng jiào jiùhùchē"
+    },
+    {
+      "icon": "🛂",
+      "en": "I lost my passport",
+      "zh": "我的护照丢了",
+      "py": "wǒ de hùzhào diū le"
+    },
+    {
+      "icon": "🧭",
+      "en": "I'm lost",
+      "zh": "我迷路了",
+      "py": "wǒ mílù le"
+    }
+  ],
+  "embassyNote": "Save your embassy's and consulate's phone numbers in your contacts before you leave. Your government's website may load slowly from China."
+}

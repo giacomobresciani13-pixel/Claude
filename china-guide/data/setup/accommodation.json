@@ -1,0 +1,33 @@
+{
+  "id": "accommodation",
+  "icon": "🏨",
+  "title": "Accommodation",
+  "why": "Not every hotel in China is allowed to host foreign guests.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w8",
+      "text": "Book on Trip.com or another big site, and check the hotel accepts foreign guests"
+    },
+    {
+      "when": "w8",
+      "text": "Not sure? Message the hotel before you pay and ask if they accept foreign passports"
+    },
+    {
+      "when": "arrival",
+      "text": "At check-in, show your passport: the hotel registers you with the police"
+    }
+  ],
+  "tips": [
+    {
+      "q": "A hotel refused me",
+      "a": "It probably doesn't have a licence for foreign guests. Ask for help finding a nearby hotel that does."
+    },
+    {
+      "q": "The hotel asks for a deposit",
+      "a": "Normal. You pay by card or Alipay and get it back at check-out."
+    }
+  ],
+  "note": "Staying with friends or in a private flat? Ask how to register with the local police.",
+  "order": 6
+}

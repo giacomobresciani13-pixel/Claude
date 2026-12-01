@@ -1,0 +1,51 @@
+{
+  "timeline": [
+    {
+      "id": "w8",
+      "label": "8+ weeks before"
+    },
+    {
+      "id": "w4",
+      "label": "4 weeks before"
+    },
+    {
+      "id": "w2",
+      "label": "2 weeks before"
+    },
+    {
+      "id": "w1",
+      "label": "The week before"
+    },
+    {
+      "id": "arrival",
+      "label": "On arrival"
+    },
+    {
+      "id": "trip",
+      "label": "During your trip"
+    }
+  ],
+  "categories": {
+    "see": {
+      "label": "Sights",
+      "icon": "🏯",
+      "color": "#d64545"
+    },
+    "eat": {
+      "label": "Food",
+      "icon": "🥟",
+      "color": "#e08a1e"
+    },
+    "shop": {
+      "label": "Shopping",
+      "icon": "🛍️",
+      "color": "#7a5cd6"
+    },
+    "move": {
+      "label": "Transport",
+      "icon": "🚄",
+      "color": "#2f80c9"
+    }
+  },
+  "holidays": "Avoid Chinese public holidays if you can: Spring Festival (late Jan–Feb, date changes every year), the May 1st holiday week, and National Day Golden Week (1–7 October). Trains, hotels and sights are packed and prices go up."
+}

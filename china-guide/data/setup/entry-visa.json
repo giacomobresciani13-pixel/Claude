@@ -1,0 +1,41 @@
+{
+  "id": "entry-visa",
+  "icon": "🛂",
+  "title": "Entry & visa",
+  "why": "Without the right document you can't board the plane.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w8",
+      "text": "Check if your passport can enter China visa-free, and for how many days (the list of countries and the number of days change often)"
+    },
+    {
+      "when": "w8",
+      "text": "Check your passport validity and blank pages against the current rules"
+    },
+    {
+      "when": "w8",
+      "text": "Staying longer, or not on the visa-free list? Apply for a visa at a Chinese Visa Application Service Center"
+    },
+    {
+      "when": "w8",
+      "text": "Only passing through China to a third country? Check the visa-free transit rules (eligible airports and the onward-ticket requirement)"
+    },
+    {
+      "when": "w1",
+      "text": "Fill in the arrival card (online before you fly, or on paper at the airport)"
+    },
+    {
+      "when": "w1",
+      "text": "Save a photo of your passport on your phone so you can see it offline"
+    }
+  ],
+  "tips": [
+    {
+      "q": "I'm going to Hong Kong too. Does it count as leaving China?",
+      "a": "Yes. Hong Kong has its own border. Every crossing between Hong Kong and Shenzhen is an exit from mainland China and a new entry. Count this when you plan your visa-free days."
+    }
+  ],
+  "note": "Rules change often. Always check the official Chinese embassy website for your country before you book.",
+  "order": 1
+}

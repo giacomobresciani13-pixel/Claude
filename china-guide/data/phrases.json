@@ -1,0 +1,153 @@
+[
+  {
+    "group": "Basics",
+    "items": [
+      {
+        "en": "Hello",
+        "zh": "你好",
+        "py": "nǐ hǎo"
+      },
+      {
+        "en": "Thank you",
+        "zh": "谢谢",
+        "py": "xièxie"
+      },
+      {
+        "en": "I don't speak Chinese",
+        "zh": "我不会说中文",
+        "py": "wǒ bú huì shuō zhōngwén"
+      },
+      {
+        "en": "How much is it?",
+        "zh": "多少钱？",
+        "py": "duōshao qián?"
+      },
+      {
+        "en": "Too expensive",
+        "zh": "太贵了",
+        "py": "tài guì le"
+      },
+      {
+        "en": "Where is the toilet?",
+        "zh": "洗手间在哪里？",
+        "py": "xǐshǒujiān zài nǎlǐ?"
+      }
+    ]
+  },
+  {
+    "group": "Restaurant",
+    "items": [
+      {
+        "en": "I want this",
+        "zh": "我要这个",
+        "py": "wǒ yào zhège"
+      },
+      {
+        "en": "Not spicy, please",
+        "zh": "不要辣",
+        "py": "bú yào là"
+      },
+      {
+        "en": "A little spicy",
+        "zh": "微辣",
+        "py": "wēi là"
+      },
+      {
+        "en": "I'm vegetarian",
+        "zh": "我吃素",
+        "py": "wǒ chī sù"
+      },
+      {
+        "en": "I'm allergic to peanuts",
+        "zh": "我对花生过敏",
+        "py": "wǒ duì huāshēng guòmǐn"
+      },
+      {
+        "en": "The bill, please",
+        "zh": "买单",
+        "py": "mǎidān"
+      },
+      {
+        "en": "Can I pay with Alipay?",
+        "zh": "可以用支付宝吗？",
+        "py": "kěyǐ yòng zhīfùbǎo ma?"
+      }
+    ]
+  },
+  {
+    "group": "Getting around",
+    "items": [
+      {
+        "en": "Please take me here",
+        "zh": "请带我去这里",
+        "py": "qǐng dài wǒ qù zhèlǐ"
+      },
+      {
+        "en": "Please stop here",
+        "zh": "请在这里停车",
+        "py": "qǐng zài zhèlǐ tíngchē"
+      },
+      {
+        "en": "Where is the metro station?",
+        "zh": "地铁站在哪里？",
+        "py": "dìtiě zhàn zài nǎlǐ?"
+      },
+      {
+        "en": "Where is the entrance?",
+        "zh": "入口在哪里？",
+        "py": "rùkǒu zài nǎlǐ?"
+      },
+      {
+        "en": "I'm lost",
+        "zh": "我迷路了",
+        "py": "wǒ mílù le"
+      }
+    ]
+  },
+  {
+    "group": "Emergency",
+    "items": [
+      {
+        "en": "Help!",
+        "zh": "救命！",
+        "py": "jiùmìng!"
+      },
+      {
+        "en": "Please call an ambulance",
+        "zh": "请叫救护车",
+        "py": "qǐng jiào jiùhùchē"
+      },
+      {
+        "en": "I need a doctor",
+        "zh": "我需要看医生",
+        "py": "wǒ xūyào kàn yīshēng"
+      },
+      {
+        "en": "I lost my passport",
+        "zh": "我的护照丢了",
+        "py": "wǒ de hùzhào diū le"
+      }
+    ]
+  },
+  {
+    "group": "Cantonese (Hong Kong, Guangzhou)",
+    "cantonese": true,
+    "items": [
+      {
+        "en": "Thank you / excuse me (for a service)",
+        "zh": "唔該",
+        "py": "m̀h gōi"
+      },
+      {
+        "en": "Thank you (for a gift)",
+        "zh": "多謝",
+        "py": "dō jeh"
+      },
+      {
+        "en": "How much is it?",
+        "zh": "幾多錢？",
+        "py": "géi dō chín?"
+      }
+    ]
+  }
+]

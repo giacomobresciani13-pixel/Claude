@@ -1,0 +1,45 @@
+{
+  "id": "transport",
+  "icon": "🚄",
+  "title": "Transport",
+  "why": "High-speed trains are the best way to travel between cities. Metros are cheap, clean and signed in English.",
+  "lastChecked": null,
+  "tasks": [
+    {
+      "when": "w4",
+      "text": "Add your passport to Trip.com or the official 12306 app (tickets are linked to your passport)"
+    },
+    {
+      "when": "w4",
+      "text": "Book trains early for weekends and public holidays"
+    },
+    {
+      "when": "arrival",
+      "text": "Turn on the metro QR code for your city in Alipay (search 'Transport')"
+    },
+    {
+      "when": "trip",
+      "text": "On train days, arrive well before departure: there are security checks like at an airport"
+    },
+    {
+      "when": "trip",
+      "text": "Use your passport at the ticket gates. If it doesn't scan, go to the staffed gate (人工通道)"
+    },
+    {
+      "when": "trip",
+      "text": "At airports, follow signs for 'Online car-hailing' (网约车) to find the Didi pick-up point"
+    }
+  ],
+  "tips": [
+    {
+      "q": "Which station?",
+      "a": "Big cities have several stations (for example Xi'an and Xi'an North). Check the exact name on your ticket and show the Chinese name to the driver."
+    },
+    {
+      "q": "Taking a taxi in the street",
+      "a": "Show the place name in Chinese on full screen (button 'Show to driver' on each place). Pay with the driver's QR code or in cash."
+    }
+  ],
+  "note": "Booking windows and station rules change: check in the app when you book.",
+  "order": 5
+}
